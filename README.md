@@ -2,8 +2,8 @@
 
 **AI Product Builder / Workshop Designer — Shibuya, Tokyo**
 
-人が迷わず、安全に、日常の中で使えるAIの入口をつくっています。  
-Chrome拡張、macOSツール、AIエージェント運用、データマーケティング、ワークショップ設計を横断して活動しています。
+個人事業「ゆうれい」として、人が迷わず、安全に、日常の中で使えるAIの入口をつくっています。  
+Chrome拡張、Androidアプリ、macOSツール、AIエージェント運用、データマーケティング、ワークショップ設計を横断して活動しています。
 
 **English:** Tokyo-based AI product builder and workshop designer creating practical tools, open-source experiments, and documentation for human-friendly AI workflows.
 
@@ -13,14 +13,15 @@ Chrome拡張、macOSツール、AIエージェント運用、データマーケ�
 
 ## Products & Services
 
-### 🌐 ウェブサービス
+### 🌐 ウェブサービス・プロンプト集
 
-- **[BananaX](https://furoku.github.io/bananaX/projects/infographic-evaluation/index.html?lang=ja)** — 300以上のAIインフォグラフィック用プロンプトを、見本から選んでコピーできるスタイル集
+- **[BananaX 2.0](https://furoku.github.io/bananaX/projects/infographic-evaluation/index.html?lang=ja)** — 340種類以上のAIインフォグラフィック用プロンプトを、見本から選んで使える4言語スタイル集
+- **[BananaX Pro 300](https://banananl.mojofull.com/pro-decks)** — 統一デザインの4枚連作スライド資料をつくれるプロンプトデッキ集（ブランド名・配色反映に対応）
+- **[Exit / Rooms](https://games.mojofull.com/rooms/watch)** — AI同士の判断や行動の違いをリアルタイム観戦・ソロ体験できるWeb実験室
 
 ### 🧩 Chrome拡張
 
-- **[Gemini Translator](https://github.com/furoku/gemini-translator)** — X.com上の外国語テキストをGemini APIで翻訳。用語集、日次コスト上限、サイト別ルールに対応
-- **[BananaNL](https://banananl.mojofull.com/pricing)** — NotebookLM、ChatGPT、Gemini、Grokで、デザインプロンプトを選んで入力欄へ挿入
+- **[BananaNL](https://banananl.mojofull.com/pricing)** — Gemini Notebook（旧NotebookLM）・ChatGPT・Gemini・Grokで、選んだデザインプロンプトを入力欄へワンクリック挿入（全4サイト週5回無料対応）
 
 <p align="center">
   <a href="https://banananl.mojofull.com/pricing">
@@ -28,13 +29,17 @@ Chrome拡張、macOSツール、AIエージェント運用、データマーケ�
   </a>
 </p>
 
-- **[BananaGM](https://chromewebstore.google.com/detail/bananagm/ipjhfbcgjmbiledamkaghljnneabaock)** — プロンプトサイトからGeminiへ、内容をワンクリックで受け渡し
+- **[BananaGM](https://chromewebstore.google.com/detail/bananagm/ipjhfbcgjmbiledamkaghljnneabaock)** — Geminiの画像作成モード起動から300種のプロンプト挿入・My保存までをワンクリックで支援
+- **[BananaX Infograph](https://furoku.github.io/banana-infograph/)** — Xの投稿文やテキストから図解インフォグラフィックを生成・添付するChrome拡張
+- **[まもるくん](https://mamoru.mojofull.com/)** — ChatGPTやGeminiへ送る前に、個人情報・機密情報・画像EXIFを見つけて確認・マスク
+- **[trueX](https://truex.mojofull.com/)** — Xタイムライン上の主張と根拠をリアルタイムに分類・ファクト検証するChrome拡張
+- **[Auto-WebMCP](https://chromewebstore.google.com/detail/nbdhndkellhbabajekfcmppmfadliaal)** — 未対応の既存Webサイトを開いた瞬間にWebMCPツール化し、決済・送信には人間承認の安全ロックをかけるChrome拡張
 - **[mazemaze](https://mazemaze.mojofull.com/)** — Webページの一部を学びたい言語に置き換え、普段の記事を読みながら語学学習
-- **[まもるくん](https://mamoru.mojofull.com/)** — ChatGPTやGeminiへ送る前に、個人情報・機密情報を見つけて確認・マスク
+- **[Gemini Translator](https://github.com/furoku/gemini-translator)** — X.com上の外国語テキストをGemini APIで翻訳。用語集、日次コスト上限、サイト別ルールに対応
 
 ### 🤖 Androidアプリ
 
-- **[Banana Keyboard](https://keyboard.mojofull.com/)** — スライドのデザイン指示や自分のプロンプトを、Androidのキーボードから選んで挿入
+- **[Banana Keyboard](https://keyboard.mojofull.com/)** — スライドのデザイン指示や自分のプロンプトを、Androidのキーボードから1タップで挿入（4言語対応）
 
 ### 🖥️ macOSユーティリティ
 
@@ -59,7 +64,7 @@ Chrome拡張、macOSツール、AIエージェント運用、データマーケ�
 
 ## What I Do
 
-- **AI Product Building** — Gemini、NotebookLM、MCP、Chrome Extensionを使った実用的なAI導線の設計
+- **AI Product Building** — Gemini、Gemini Notebook（NotebookLM）、MCP・WebMCP、Chrome Extensionを使った実用的なAI導線の設計
 - **Data Marketing** — GA4、GCP、可視化を使ったデータドリブンなマーケティング
 - **Workshop Design** — 場づくり、ファシリテーション、共創プロセスの設計
 - **Documentation as Interface** — README、ブログ、API、`llms.txt`を一つの利用導線として設計
